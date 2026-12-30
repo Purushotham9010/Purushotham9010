@@ -1,0 +1,7 @@
+{
+  "building": "Kubernetes Incident Triage Agent — read-only, evaluation-driven and designed for synthetic incident data",
+  "next_milestone": "Define incident schema, diagnosis rubric and first reproducible CrashLoopBackOff scenario",
+  "learning_focus": "AI agent evaluation, secure tool access, MCP integrations and production observability",
+  "open_to": "Azure DevOps, AKS/Kubernetes, Platform Engineering, SRE and AI Platform Engineering roles",
+  "last_updated": "2026-12-30"
+}
